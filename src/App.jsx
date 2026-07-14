@@ -1,5 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import './App.css'
+import AddTeam from './Components/AddTeam'
+import ViewTeams from './Components/ViewTeams'
 
 function App() {
 
