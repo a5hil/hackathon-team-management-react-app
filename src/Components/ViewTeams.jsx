@@ -8,7 +8,7 @@ const ViewTeams = () => {
     const [data, changeData] = useState([])
 
     const fetchData = () => {
-        axios.get('http://localhost:3000/view-teams').then(
+        axios.post('http://localhost:3000/view-teams').then(
             (response) => {
                 changeData(response.data)
             }
